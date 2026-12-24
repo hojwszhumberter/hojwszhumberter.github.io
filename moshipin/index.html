@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑视频在线观看_蘑视频免费在线观看_蘑视频高清追剧平台</title>
+<meta name="description" content="蘑视频在线观看聚合海量高清影视与短视频资源，支持蘑视频免费在线观看、分类筛选与多端同步播放，2026年新片热剧一站畅享。">
+<meta name="keywords" content="蘑视频在线观看,蘑视频免费在线观看,蘑视频高清追剧">
+<meta name="author" content="蘑视频">
+<meta property="og:title" content="蘑视频在线观看_蘑视频免费在线观看_蘑视频高清追剧平台">
+<meta property="og:description" content="蘑视频在线观看，聚合高清影视与短视频，蘑视频免费在线观看更轻松。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.moshipin.example/">
+<style>
+:root{
+  --brand:#2f7f6f;
+  --brand-dark:#1f5c50;
+  --brand-light:#e6f3ef;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#1d2b28;
+  --ink-soft:#4b5d59;
+  --line:#d9e5e1;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,92,80,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.22rem);}
+p{margin:0 0 1em;}
+
+/* 顶部栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.02em;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#4aa88f);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(47,127,111,.35);
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--card);border-radius:12px;cursor:pointer;padding:0;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* 首屏 */
+.hero{
+  background:radial-gradient(1100px 480px at 12% -10%,#dff0eb 0%,transparent 60%),
+             linear-gradient(160deg,#ffffff 0%,#eef6f3 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0 clamp(1.8rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a85f1c;
+  font-weight:700;font-size:.82rem;padding:.32rem .8rem;border-radius:999px;
+  margin-bottom:.9rem;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.85rem);color:var(--brand-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,127,111,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:#dcece7;
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.9rem 1.1rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(to top,rgba(18,45,40,.82),transparent);
+}
+.stat-row{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line);}
+.stat-row div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat-row div span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.6rem;}
+.section-head .kicker{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.35rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdcd4;}
+.card-img{position:relative;background:#e6f1ee;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,92,80,.9);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#6f827d;gap:.5rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;}
+.tag{
+  font-size:.72rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:600;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;font-size:.78rem;padding:.28rem .7rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn[data-liked="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a85f1c;}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,127,111,.14);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{
+  display:none;padding:1.2rem;background:var(--accent-soft);color:#8a5218;
+  border-radius:12px;font-weight:600;text-align:center;
+}
+.empty-tip.show{display:block;}
+
+/* 特色条 */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-light);
+  display:grid;place-items:center;font-size:1.15rem;color:var(--brand-dark);margin-bottom:.7rem;
+}
+.feature h3{margin:0 0 .35rem;font-size:1.02rem;}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 流程 */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:step;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;box-shadow:0 2px 10px rgba(31,92,80,.05);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.92rem;
+}
+.step h3{margin:.5rem 0 .35rem;font-size:1rem;}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.05rem;
+  transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand);box-shadow:0 6px 18px rgba(47,127,111,.08);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem;flex:none;transition:transform .2s;
+}
+details.faq[open] summary::after{content:"－";}
+details.faq .faq-answer{padding:0 0 .95rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* 作者/评论区块 */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;align-items:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.panel h3{margin-top:0;color:var(--brand-dark);}
+.quote-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+.quote-list li{
+  border-left:3px solid var(--brand-light);padding:.1rem 0 .1rem .85rem;
+  font-size:.92rem;color:var(--ink-soft);
+}
+.quote-list li strong{color:var(--ink);display:block;font-size:.88rem;margin-bottom:.15rem;}
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.5rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);background:var(--brand-light);}
+.mini-btn[data-saved="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 评论 */
+.comment-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+.comment-box{display:none;margin-top:.9rem;}
+.comment-box.open{display:block;}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font-family:inherit;font-size:.9rem;color:var(--ink);resize:vertical;
+}
+.comment-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,127,111,.14);}
+.comment-list{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.7rem;}
+.comment-list li{background:var(--bg);border-radius:10px;padding:.7rem .85rem;font-size:.88rem;}
+.comment-list li b{color:var(--brand-dark);}
+.comment-list li span{display:block;color:var(--ink-soft);margin-top:.2rem;}
+
+/* 结构数据区/侧栏 */
+.aside-box{background:linear-gradient(150deg,#1f5c50,#2f7f6f);color:#fff;border-radius:var(--radius);padding:1.5rem;}
+.aside-box h3{color:#fff;margin-top:0;}
+.aside-box p{color:#d7ece6;font-size:.92rem;}
+.aside-box a{color:#ffd9a8;font-weight:700;}
+.aside-box .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);}
+.aside-box .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;}
+
+/* 页脚 */
+footer{
+  background:#173c34;color:#cfe4de;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+footer a{color:#cfe4de;}
+footer a:hover{color:#ffd9a8;}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9fbdb5;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#173c34;color:#fff;padding:.72rem 1.15rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,127,111,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-dark);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .8rem 1rem;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;}
+  nav a{padding:.72rem .85rem;font-size:1rem;}
+  .stat-row{gap:1.1rem;}
+  .stat-row div{flex:1 1 40%;}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .topbar .wrap{min-height:60px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="蘑视频首页">
+      <span class="dot" aria-hidden="true">蘑</span>
+      <span>蘑视频</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" aria-current="true">首页</a></li>
+        <li><a href="#library">片库</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">蘑视频在线观看 · 高清流畅</span>
+        <h1>蘑视频在线观看，<em>轻松追剧</em>不等待</h1>
+        <p class="lead">蘑视频在线观看聚合电影、剧集、纪录片与短视频内容，支持多端同步、智能筛选与清晰画质自适应。无论想找近期热门，还是补齐经典片单，都能在同一个入口完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库筛选</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <div class="stat-row">
+          <div><strong>12,800+</strong><span>可观看条目</span></div>
+          <div><strong>9.6 万</strong><span>活跃观影用户</span></div>
+          <div><strong>4K</strong><span>最高画质自适应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1100&q=70" alt="家庭影音场景：客厅屏幕上播放蘑视频在线观看的高清影视内容" loading="lazy" width="1100" height="688">
+        <figcaption>蘑视频在线观看 · 大屏与小屏随时切换的观影体验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选片库</span>
+        <h2>蘑视频在线观看片库：分类筛选一目了然</h2>
+        <p>输入片名或选择类型标签，即可实时过滤当前展示的推荐内容。筛选结果即时反馈，帮助你更快锁定想看的那一部。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="片库筛选">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词，如：纪录片、悬疑" aria-label="搜索片名或类型">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="电影" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-filter="短视频" aria-pressed="false">短视频</button>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的内容，试试更换关键词或切换分类标签。</div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="电影" data-key="深海回声 悬疑 电影 冒险">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="电影《深海回声》海报：暗蓝色海底光影与潜水员剪影" loading="lazy" width="700" height="438">
+            <span class="badge">电影 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p>一次深海探测任务引出十年前的失踪案，主角在层层迷雾中找回家族真相。镜头语言克制，悬念推进扎实。</p>
+            <div class="tags"><span class="tag">2小时08分</span><span class="tag">4K修复</span></div>
+            <div class="card-meta">
+              <span>评分 8.7</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>1284</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-key="云端邮差 剧集 都市 治愈">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="都市剧集《云端邮差》剧照：清晨城市天际线与骑行者" loading="lazy" width="700" height="438">
+            <span class="badge">剧集 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>云端邮差</h3>
+            <p>十二集都市单元剧，讲述一名快递员与十二位陌生人之间的温暖交汇，节奏舒缓，适合下班后放松观看。</p>
+            <div class="tags"><span class="tag">全12集</span><span class="tag">治愈</span></div>
+            <div class="card-meta">
+              <span>评分 8.3</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>965</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-key="山野四季 纪录片 自然 人文">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="纪录片《山野四季》画面：云雾缭绕的高山草甸与山谷" loading="lazy" width="700" height="438">
+            <span class="badge">纪录片 · 自然</span>
+          </div>
+          <div class="card-body">
+            <h3>山野四季</h3>
+            <p>历时两年拍摄，跟随四户山民记录一年四季的劳作与迁徙。画面通透，配乐层次分明，适合大屏观看。</p>
+            <div class="tags"><span class="tag">8集</span><span class="tag">4K HDR</span></div>
+            <div class="card-meta">
+              <span>评分 9.1</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>1576</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-key="城市漫游 短视频 生活 城市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="短视频栏目《城市漫游》封面：夜晚城市街道灯光与行人" loading="lazy" width="700" height="438">
+            <span class="badge">短视频 · 生活</span>
+          </div>
+          <div class="card-body">
+            <h3>城市漫游一分钟</h3>
+            <p>以六十秒记录一座城市的清晨，分镜紧凑、字幕简洁，适合通勤碎片时间刷一刷。</p>
+            <div class="tags"><span class="tag">60秒</span><span class="tag">日更</span></div>
+            <div class="card-meta">
+              <span>评分 8.0</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>712</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-key="第七码头 电影 剧情 犯罪">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502581827181-9fc3c76fd00a?auto=format&fit=crop&w=700&q=70" alt="电影《第七码头》海报：黄昏港口集装箱与起重机的冷色调剪影" loading="lazy" width="700" height="438">
+            <span class="badge">电影 · 剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>港口会计意外卷入一桩旧案，冷静克制的叙事把人物关系层层剥开，结尾留有长久回响。</p>
+            <div class="tags"><span class="tag">1小时52分</span><span class="tag">口碑之作</span></div>
+            <div class="card-meta">
+              <span>评分 8.5</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>1033</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-key="夜班书店 剧集 悬疑 单元">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="剧集《夜班书店》剧照：深夜书店暖黄灯光与书架通道" loading="lazy" width="700" height="438">
+            <span class="badge">剧集 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班书店</h3>
+            <p>每集一位深夜读者带来一个小故事，主线则围绕书店老板的身世悬念展开，结构精巧。</p>
+            <div class="tags"><span class="tag">全10集</span><span class="tag">单元剧</span></div>
+            <div class="card-meta">
+              <span>评分 8.8</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>1121</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-key="器物手记 纪录片 人文 手艺">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=700&q=70" alt="纪录片《器物手记》画面：手工艺人在木桌前打磨器物特写" loading="lazy" width="700" height="438">
+            <span class="badge">纪录片 · 人文</span>
+          </div>
+          <div class="card-body">
+            <h3>器物手记</h3>
+            <p>走访十位手艺人，用慢镜头拆解一门手艺的时间成本，安静而有分量。</p>
+            <div class="tags"><span class="tag">6集</span><span class="tag">纪实</span></div>
+            <div class="card-meta">
+              <span>评分 9.0</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>889</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-key="厨房十秒 短视频 美食 教程">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="短视频栏目《厨房十秒》封面：摆盘精致的热茶与点心俯拍" loading="lazy" width="700" height="438">
+            <span class="badge">短视频 · 美食</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房十秒</h3>
+            <p>十秒教会一道家常小食，步骤拆解清晰，周末在家随手复刻。</p>
+            <div class="tags"><span class="tag">10秒</span><span class="tag">教程</span></div>
+            <div class="card-meta">
+              <span>评分 7.9</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <em>604</em></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">平台优势</span>
+        <h2>为什么选择蘑视频在线观看</h2>
+        <p>我们在播放体验、内容组织与使用便捷性三方面持续打磨，让每一次打开页面都更省心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>清晰度自适应</h3>
+          <p>根据当前网络状况在 480P 至 4K 之间平滑切换，减少缓冲等待，弱网下依然连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>多端进度同步</h3>
+          <p>手机、平板与电视端的观看记录自动对齐，随时接着上次的进度继续，不重复找位置。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⊞</div>
+          <h3>分类与标签体系</h3>
+          <p>按类型、时长、年份多维标签组织内容，配合片库筛选，几秒内就能缩小选择范围。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>界面清爽无干扰</h3>
+          <p>页面信息层级清晰，播放控制按钮收拢在下方，支持键盘快捷键，观影时注意力更集中。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观看指南</span>
+        <h2>蘑视频在线观看的四步流程</h2>
+        <p>第一次使用？按照下面四个步骤，很快就能找到想看的内容并顺利开始播放。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选定内容</h3>
+          <p>在片库中通过关键词搜索或类型标签筛选，浏览项目简介与评分，确定想看的一部。</p>
+        </div>
+        <div class="step">
+          <h3>确认画质</h3>
+          <p>播放页默认跟随网络自动选择清晰度，也可手动切换到更高清晰度获得更细致的画面。</p>
+        </div>
+        <div class="step">
+          <h3>记录进度</h3>
+          <p>登录后观看进度自动保存，中途退出再回来时，可直接从上次位置继续播放。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与分享</h3>
+          <p>喜欢的内容点击收藏即可加入个人列表，也可以复制链接分享给朋友一起讨论。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2rem;">
+        <div class="panel">
+          <h3>影迷怎么说</h3>
+          <ul class="quote-list">
+            <li><strong>林一舟 · 资深影迷</strong>片库里纪录片分类做得很细，尤其是一夜间能集中看完一个主题，体验很顺。</li>
+            <li><strong>苏沐 · 上班族</strong>通勤路上用手机看短视频栏目，回来切到电视接着看剧集，进度是同步的，很省事。</li>
+            <li><strong>陈知远 · 家庭用户</strong>清晰度自动切换帮了大忙，家里网络一般时候也不会频繁卡住。</li>
+          </ul>
+        </div>
+        <aside class="aside-box">
+          <h3>把常看的加入收藏</h3>
+          <p>收藏后会出现在你的个人列表里，下次打开页面可以直接找到。也可以复制当前链接，发给同样兴趣的朋友。</p>
+          <div class="action-row">
+            <button class="mini-btn" id="saveBtn" data-saved="false" aria-pressed="false">☆ 收藏本页</button>
+            <button class="mini-btn" id="copyBtn">复制链接</button>
+            <button class="mini-btn" id="shareBtn">生成分享提示</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于蘑视频在线观看的疑问解答</h2>
+        <p>下面是使用过程中最常见的问题，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>蘑视频在线观看需要注册账号吗？</summary>
+          <div class="faq-answer">基础浏览与播放不需要注册即可体验。若希望同步观看进度、保存片单，则需要注册账号，整个过程只需填写手机号完成验证。</div>
+        </details>
+        <details class="faq">
+          <summary>画质如何选择，会不会消耗很多流量？</summary>
+          <div class="faq-answer">默认开启智能画质，系统会根据实时网速调整清晰度。使用移动数据时建议手动选择较低清晰度，或在设置中开启仅在无线网络下播放高码率内容。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么有时候进度没有同步？</summary>
+          <div class="faq-answer">进度同步依赖账号登录状态与网络连接。如果在离线状态下观看，重新联网后稍等片刻即可完成同步，也可以手动刷新观看记录页面。</div>
+        </details>
+        <details class="faq">
+          <summary>片库筛选结果和搜索不一致怎么办？</summary>
+          <div class="faq-answer">筛选标签与搜索关键词会同时生效。若结果偏少，可以先点击“全部”重置分类标签，再重新输入更简短的关键词进行搜索。</div>
+        </details>
+        <details class="faq">
+          <summary>能否在没有网络的环境下观看？</summary>
+          <div class="faq-answer">目前支持部分内容在应用内缓存到本地，缓存完成后可在离线状态播放。具体可缓存的条目会在详情页标注清晰图标。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于我们</span>
+        <h2>蘑视频：让好内容更容易被看见</h2>
+        <p>我们专注于视频内容的组织与播放体验优化，坚持清晰的页面结构、稳定的播放链路和透明的信息展示。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>内容团队与更新节奏</h3>
+          <p>蘑视频的内容编辑团队每周固定更新推荐片单，覆盖电影、剧集、纪录片与短视频四大类目。每一条内容都会补充类型标签、时长信息与简短介绍，方便快速判断是否符合个人口味。</p>
+          <p>对于较长的剧集与纪录片，编辑部会按主题整理成系列合集，减少逐条翻找的时间成本。你也可以在片库页面使用标签组合，得到更贴合兴趣的推荐结果。</p>
+          <h3 style="margin-top:1.2rem;">反馈与建议</h3>
+          <p>遇到播放异常、信息错误或希望新增的分类标签，可以点击下方按钮提交反馈，我们会按周汇总处理并回访。</p>
+          <div class="action-row">
+            <button class="mini-btn comment-toggle" id="commentToggle" aria-expanded="false">展开评论与反馈</button>
+            <button class="mini-btn" id="reportBtn">提交反馈</button>
+          </div>
+          <div class="comment-box" id="commentBox">
+            <textarea id="commentText" placeholder="写下你对蘑视频在线观看页面的建议或遇到的问题…" aria-label="反馈内容"></textarea>
+            <div class="action-row">
+              <button class="mini-btn" id="submitComment">提交评论</button>
+            </div>
+            <ul class="comment-list" id="commentList">
+              <li><b>阿晴</b><span>希望片库能多一个按年份筛选的选项，找老片更方便。</span></li>
+              <li><b>周末观影团</b><span>纪录片分类更新很快，上周刚上线的《器物手记》已经看完了。</span></li>
+            </ul>
+          </div>
+        </div>
+        <aside class="panel">
+          <h3>服务信息</h3>
+          <ul class="quote-list">
+            <li><strong>内容更新</strong>每日 08:00 与 20:00 两次集中更新推荐与片单。</li>
+            <li><strong>技术支持</strong>播放故障响应时间为工作日 9:00 至 21:00。</li>
+            <li><strong>版权声明</strong>本页面所有条目信息用于内容索引与展示说明。</li>
+            <li><strong>隐私说明</strong>仅收集必要的账号与观看进度信息，用于同步服务。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft);">页面最后整理时间：2026 年 12 月 24 日。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蘑视频</h4>
+        <p style="font-size:.9rem;color:#a9c8c0;max-width:30em;">蘑视频在线观看，聚合电影、剧集、纪录片与短视频内容，提供蘑视频免费在线观看与多端同步播放体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">片库筛选</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#library">蘑视频在线观看</a></li>
+          <li><a href="#library">蘑视频免费在线观看</a></li>
+          <li><a href="#library">蘑视频高清追剧</a></li>
+          <li><a href="#contact">蘑视频内容更新</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑视频 · 蘑视频在线观看</span>
+      <span>页面信息整理于 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蘑视频",
+  "alternateName":"蘑视频在线观看",
+  "url":"https://www.moshipin.example/",
+  "description":"蘑视频在线观看聚合高清影视与短视频内容，支持分类筛选与多端同步播放。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"蘑视频"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.moshipin.example/#library?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    links.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current.id){
+        a.setAttribute('aria-current','true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchKw = (!kw || text.indexOf(kw) !== -1);
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('em');
+      var count = parseInt(numEl.textContent, 10);
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+        numEl.textContent = count - 1;
+        showToast('已取消喜欢');
+      } else {
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+        numEl.textContent = count + 1;
+        showToast('已加入喜欢列表');
+      }
+    });
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.getAttribute('data-saved') === 'true';
+    if(saved){
+      saveBtn.setAttribute('data-saved','false');
+      saveBtn.setAttribute('aria-pressed','false');
+      saveBtn.textContent = '☆ 收藏本页';
+      showToast('已取消收藏');
+    } else {
+      saveBtn.setAttribute('data-saved','true');
+      saveBtn.setAttribute('aria-pressed','true');
+      saveBtn.textContent = '★ 已收藏';
+      showToast('已收藏，下次打开可快速找到');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给好友，即可一起讨论片单');
+  });
+
+  /* 评论展开与提交 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentBox = document.getElementById('commentBox');
+  commentToggle.addEventListener('click', function(){
+    var open = commentBox.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起评论与反馈' : '展开评论与反馈';
+  });
+
+  var commentText = document.getElementById('commentText');
+  var commentList = document.getElementById('commentList');
+  document.getElementById('submitComment').addEventListener('click', function(){
+    var val = commentText.value.trim();
+    if(val.length < 2){
+      showToast('请先填写至少两个字的反馈内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    var span = document.createElement('span');
+    span.textContent = val;
+    li.appendChild(b);
+    li.appendChild(span);
+    commentList.appendChild(li);
+    commentText.value = '';
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈入口已打开，请在下方评论区描述问题');
+    commentBox.classList.add('open');
+    commentToggle.setAttribute('aria-expanded','true');
+    commentToggle.textContent = '收起评论与反馈';
+    commentText.focus();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
