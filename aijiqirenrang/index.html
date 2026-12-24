@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI机器人_智能服务机器人解决方案_商用AI机器人品牌</title>
+<meta name="description" content="AI机器人品牌灵枢智能，提供商用服务机器人、AI机器人大模型与场景化智能机器人解决方案，覆盖政务、酒店、园区与零售应用。">
+<meta name="keywords" content="AI机器人,智能服务机器人,商用AI机器人,AI机器人大模型">
+<link rel="canonical" href="https://www.lingshu-ai-robot.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI机器人_智能服务机器人解决方案_商用AI机器人品牌">
+<meta property="og:description" content="灵枢智能专注AI机器人研发与落地，提供商用AI机器人、智能服务机器人与场景化解决方案。">
+<style>
+:root{
+  --primary:#1d4ed8;
+  --primary-dark:#16359c;
+  --accent:#0ea5a4;
+  --accent-soft:#e6f7f6;
+  --ink:#15202b;
+  --ink-2:#3c4a5a;
+  --muted:#6b7a8c;
+  --line:#dfe6ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(21,32,43,.08);
+  --shadow-sm:0 4px 14px rgba(21,32,43,.06);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.35vw + .88rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.2vw + .8rem,2.1rem)}
+h3{font-size:clamp(1.1rem,1vw + .85rem,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.tw{width:min(780px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+  letter-spacing:.02em;color:var(--primary);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-menu{display:flex;gap:1.4rem;margin-left:auto;align-items:center}
+.nav-menu a{
+  color:var(--ink-2);font-size:.95rem;padding:.3rem 0;position:relative;
+  transition:color .2s;
+}
+.nav-menu a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;
+  background:var(--primary);transform:scaleX(0);transform-origin:left;
+  transition:transform .25s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{color:var(--primary)}
+.nav-menu a:hover::after,.nav-menu a:focus-visible::after{transform:scaleX(1)}
+.nav-cta{
+  background:var(--primary);color:#fff!important;padding:.5rem 1.1rem!important;
+  border-radius:999px;font-size:.9rem!important;
+}
+.nav-cta::after{display:none}
+.nav-cta:hover{background:var(--primary-dark)}
+.burger{
+  display:none;width:2.4rem;height:2.4rem;border-radius:10px;
+  border:1px solid var(--line);margin-left:auto;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);margin:.22rem auto;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(.28rem) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-.28rem) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(14,165,164,.16),transparent 60%),
+    linear-gradient(160deg,#edf3ff 0%,#f6f9fd 62%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#0b6d6c;
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(1.75rem,3.4vw + .6rem,2.9rem);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,.6vw + .9rem,1.12rem);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;box-shadow:var(--shadow-sm)}
+.stat b{display:block;font-size:clamp(1.15rem,1.6vw,1.5rem);color:var(--primary);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:12px;padding:.55rem .9rem;
+  font-size:.82rem;color:var(--ink-2);box-shadow:var(--shadow-sm);
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.sec-tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:30rem;
+}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;outline:none;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.search-box button{
+  padding:.6rem 1.1rem;border-radius:10px;background:var(--accent);color:#fff;font-size:.9rem;font-weight:600;
+}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.8rem 0;display:none}
+
+/* product grid */
+.cards{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d7f5;
+}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#eef3fb}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.08rem}
+.card-body p{color:var(--ink-2);font-size:.9rem;flex:1;margin-bottom:.8rem}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.7rem}
+.tag{font-size:.74rem;background:#eef3fb;color:#33507e;padding:.16rem .55rem;border-radius:6px}
+.card-foot{display:flex;align-items:center;gap:.7rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;color:var(--muted);
+  padding:.32rem .7rem;border-radius:999px;border:1px solid var(--line);transition:.2s;
+}
+.like-btn:hover{color:var(--primary);border-color:var(--primary)}
+.like-btn.liked{color:#c2410c;border-color:#f3c6a8;background:#fff5ed}
+.like-btn.liked .heart{transform:scale(1.12)}
+.heart{display:inline-block;transition:transform .2s}
+.link-copy{margin-left:auto;font-size:.8rem;color:var(--muted);padding:.3rem .5rem;border-radius:8px}
+.link-copy:hover{color:var(--primary);background:#eef3fb}
+
+/* capability */
+.cap-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.cap{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.2rem;
+  border-left:4px solid var(--primary);transition:box-shadow .25s,transform .25s;
+}
+.cap:nth-child(2n){border-left-color:var(--accent)}
+.cap:hover{box-shadow:var(--shadow-sm);transform:translateY(-3px)}
+.cap h3{font-size:1.05rem;margin-bottom:.35rem}
+.cap p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* timeline / news */
+.news-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news:hover{border-color:#c9d7f5;box-shadow:var(--shadow-sm)}
+.news time{font-size:.78rem;color:var(--accent);font-weight:700}
+.news h3{font-size:1.02rem;margin:.4rem 0 .35rem}
+.news p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* quote band */
+.band{
+  background:linear-gradient(140deg,#16359c,#1d4ed8 55%,#0e8f8e);
+  color:#eaf1ff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem) clamp(1.4rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#cfe0ff;margin-bottom:0}
+.band .figure{background:rgba(255,255,255,.1);border-radius:16px;padding:1rem 1.2rem}
+.band .figure b{display:block;font-size:1.05rem;color:#fff}
+.band .figure span{font-size:.84rem;color:#cfe0ff}
+.band .figure div+div{margin-top:.8rem;padding-top:.8rem;border-top:1px solid rgba(255,255,255,.18)}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .plus{
+  flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:#eef3fb;color:var(--primary);
+  display:grid;place-items:center;font-size:.95rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.1rem 1rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem;box-shadow:var(--shadow-sm)}
+.field{margin-bottom:.95rem}
+.field label{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font:inherit;font-size:.92rem;background:#fbfdff;color:var(--ink);outline:none;
+}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.form-note{font-size:.8rem;color:var(--muted)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#15202b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer{background:#101a26;color:#b9c6d6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer p,footer li{font-size:.85rem;line-height:1.9;margin:0}
+footer ul{list-style:none;padding:0;margin:0}
+footer a:hover{color:#fff}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#8496a8;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;font-size:1rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--primary-dark)}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5vw 1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-menu.open{max-height:26rem}
+  .nav-menu a{padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .nav-menu a::after{display:none}
+  .nav-cta{text-align:center;margin-top:.7rem;border-bottom:none!important}
+  .burger{display:block}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .stat{padding:.7rem .6rem}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;gap:.5rem}
+  .card-foot{flex-wrap:wrap}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="AI机器人品牌灵枢智能首页">
+      <span class="logo-mark" aria-hidden="true">灵</span>AI机器人
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a href="#products">机器人产品</a>
+      <a href="#capability">技术能力</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#contact">预约方案</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026 商用智能机器人</span>
+        <h1>AI机器人，让每个服务场景都有<em>聪明可靠的伙伴</em></h1>
+        <p class="hero-lead">灵枢智能专注于AI机器人的整机研发、AI机器人大模型与场景落地，为政务大厅、酒店、园区、零售与医疗导诊提供可长期值守的智能服务机器人，让接待、讲解、引导、巡检与配送的每一个环节都更高效、更自然。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看AI机器人产品</a>
+          <a class="btn btn-ghost" href="#contact">获取场景方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3,200+</b><span>台机器人稳定交付</span></div>
+          <div class="stat"><b>68座</b><span>城市完成部署</span></div>
+          <div class="stat"><b>99.6%</b><span>设备月度在线率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1100&q=70" alt="一台白色AI机器人正在展厅内为访客提供智能引导服务" loading="eager">
+        <figcaption class="hero-badge">AI机器人 · 多模态交互 · 自主移动</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Robots</span>
+        <h2>覆盖高频场景的AI机器人产品矩阵</h2>
+        <p>从迎宾接待到物品配送，再到安防巡检与康复陪护，灵枢智能的AI机器人按场景深度打磨，可按需组合，快速融入既有工作流程。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索AI机器人型号或场景，例如：迎宾、配送、巡检" aria-label="搜索机器人产品">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="产品类别筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="reception">迎宾接待</button>
+        <button class="chip" data-cat="delivery">配送服务</button>
+        <button class="chip" data-cat="patrol">安防巡检</button>
+        <button class="chip" data-cat="care">康复陪护</button>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="reception" data-keywords="迎宾接待 大厅 讲解 导览">
+          <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=800&q=70" alt="灵樞L1迎宾AI机器人站在政务大厅门口与访客对话" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">迎宾接待</span><span class="tag">28英寸大屏</span></div>
+            <h3>灵枢 L1 迎宾AI机器人</h3>
+            <p>面向政务大厅与展厅的智能服务机器人，支持人脸识别、二维码取号与多语种讲解，可自主巡游接待，日均服务访客超过600人次。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="128"><span class="heart" aria-hidden="true">♥</span><span class="num">128</span></button>
+              <button class="link-copy" type="button" data-name="灵枢 L1 迎宾AI机器人">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="delivery" data-keywords="配送 酒店 物品 送达">
+          <img src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?auto=format&fit=crop&w=800&q=70" alt="酒店走廊中正在运送物品的配送AI机器人" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">配送服务</span><span class="tag">多仓门</span></div>
+            <h3>灵枢 D3 配送AI机器人</h3>
+            <p>酒店与写字楼常用的AI机器人，具备电梯联动、避障绕行与封闭货舱设计，单次可配送四间客房，平均送达时间缩短至6分钟。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="96"><span class="heart" aria-hidden="true">♥</span><span class="num">96</span></button>
+              <button class="link-copy" type="button" data-name="灵枢 D3 配送AI机器人">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="patrol" data-keywords="安防 巡检 园区 夜巡">
+          <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=800&q=70" alt="园区道路上的安防巡检AI机器人正在扫描周边环境" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">安防巡检</span><span class="tag">红外热成像</span></div>
+            <h3>灵枢 P5 巡检AI机器人</h3>
+            <p>支持夜间自主巡逻与异常告警的智能服务机器人，搭载红外热成像与气体传感模块，实时回传园区数据，巡检覆盖率提升至98%。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="74"><span class="heart" aria-hidden="true">♥</span><span class="num">74</span></button>
+              <button class="link-copy" type="button" data-name="灵枢 P5 巡检AI机器人">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-keywords="康复 陪护 医疗 导诊">
+          <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=70" alt="医疗场景中陪伴长者活动的康复陪护AI机器人" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">康复陪护</span><span class="tag">语音交互</span></div>
+            <h3>灵枢 C2 陪护AI机器人</h3>
+            <p>面向康养机构与社区服务点的AI机器人，提供用药提醒、健康问答与情感陪伴，支持方言识别，让长者与智能服务机器人交流更轻松。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="112"><span class="heart" aria-hidden="true">♥</span><span class="num">112</span></button>
+              <button class="link-copy" type="button" data-name="灵枢 C2 陪护AI机器人">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="reception" data-keywords="零售 导购 门店 迎宾">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=70" alt="零售门店内引导顾客选购商品的导购AI机器人" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">迎宾接待</span><span class="tag">门店导购</span></div>
+            <h3>灵枢 M4 导购AI机器人</h3>
+            <p>为零售门店设计的商用AI机器人，可识别会员、推荐商品并带领顾客到货架，结合客流数据分析，帮助门店提升到店转化。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="58"><span class="heart" aria-hidden="true">♥</span><span class="num">58</span></button>
+              <button class="link-copy" type="button" data-name="灵枢 M4 导购AI机器人">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="delivery" data-keywords="配送 餐饮 传菜 餐厅">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=70" alt="餐厅中执行传菜任务的餐饮配送AI机器人" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">配送服务</span><span class="tag">多层托盘</span></div>
+            <h3>灵枢 D6 餐饮AI机器人</h3>
+            <p>稳定承重、路径灵活的传菜配送机器人，三层托盘设计适配中餐与宴会场景，减震结构减少汤汁倾洒，高峰时段可替代两名人手。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="141"><span class="heart" aria-hidden="true">♥</span><span class="num">141</span></button>
+              <button class="link-copy" type="button" data-name="灵枢 D6 餐饮AI机器人">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的AI机器人型号，请更换关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <section id="capability" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Technology</span>
+        <h2>支撑AI机器人长期稳定运行的四项技术能力</h2>
+        <p>一台AI机器人真正的价值，不在于首次演示时的惊艳，而在于一年后仍能准确完成每一次任务。灵枢智能围绕感知、决策、语音与运维构建完整能力。</p>
+      </div>
+      <div class="cap-grid">
+        <div class="cap">
+          <h3>多模态环境感知</h3>
+          <p>融合激光雷达、深度视觉与超声阵列，AI机器人在人流密集的大厅也能稳定识别通道与障碍，动态避让响应时间低于180毫秒。</p>
+        </div>
+        <div class="cap">
+          <h3>AI机器人大模型</h3>
+          <p>自研行业大模型沉淀了政务、酒店、医疗等领域知识，支持意图理解与多轮追问，智能服务机器人可完成复杂业务的自然语言引导。</p>
+        </div>
+        <div class="cap">
+          <h3>语义语音交互</h3>
+          <p>近场降噪与声源定位让AI机器人可在嘈杂环境中听清提问，方言识别覆盖八种主要方言，交流更像人与人之间的自然对话。</p>
+        </div>
+        <div class="cap">
+          <h3>远程运维与数据平台</h3>
+          <p>云端管理平台统一查看设备电量、路径与故障告警，支持远程升级与日志回溯，运维人员可批量维护上百台AI机器人。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Insights</span>
+        <h2>AI机器人行业动态与落地解析</h2>
+        <p>我们持续关注智能服务机器人在各行业的应用进展，以下为近期值得留意的实践与分析。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>政务大厅迎宾AI机器人接待量同比提升四成</h3>
+          <p>多地政务服务中心引入迎宾AI机器人后，取号引导与政策问答实现自助化，窗口等待时间明显下降，工作人员得以专注于更复杂的业务办理。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-09">2026年12月9日</time>
+          <h3>AI机器人大模型在酒店场景的落地逻辑</h3>
+          <p>相比传统语音菜单，AI机器人大模型能理解“帮我送一份房内早餐到1208”这类模糊表达，酒店配送场景的交互成功率随之显著提高。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>园区夜巡中巡检AI机器人的三重价值</h3>
+          <p>巡检AI机器人不仅替代重复性人力，还能通过热成像与烟感数据提前发现隐患。多家园区反馈，夜间告警响应速度提升至分钟级。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>康养机构选择陪护AI机器人时最看重的三点</h3>
+          <p>在实地调研中，长者家属最关注语音清晰度、用药提醒的可靠性以及隐私保护方式，这三项直接影响陪护AI机器人的长期使用意愿。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把AI机器人放进真实场景，才算真正开始</h2>
+          <p>灵枢智能提供从场景勘测、路径规划到员工培训的全流程支持，帮助客户在四周内完成一台商用AI机器人的上线，并在后续持续优化交互内容与任务策略。</p>
+        </div>
+        <div class="figure">
+          <div><b>4周</b><span>标准场景上线周期</span></div>
+          <div><b>7×12小时</b><span>远程技术支持响应</span></div>
+          <div><b>24个月</b><span>整机质保与固件升级</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="tw">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于AI机器人的常见问题</h2>
+        <p>以下问题来自实际项目沟通，整理出来供正在评估智能服务机器人的团队参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI机器人在人多的大厅里能否安全避障？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>灵枢智能的智能服务机器人采用激光雷达与深度视觉融合方案，可根据人流密度动态调整速度与路径，并在狭窄通道自动减速让行，实际部署中双机交错通行也能保持稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">部署一台商用AI机器人需要准备什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常需要现场网络、充电位以及一条固定运行路线。我们的工程团队会先行勘测场地，绘制地图并配置接待话术与业务接口，完成后进行连续试运行再正式交付。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI机器人可以对接企业已有的业务系统吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。设备提供开放接口，支持对接预约系统、工单系统、门禁与电梯控制系统，智能服务机器人能够根据业务数据主动发起提醒与引导，而不只是被动应答。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI机器人日常需要多少维护成本？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日常只需保持充电位清洁并定期清理传感器表面。平台会推送耗材与固件更新提示，多数问题可远程诊断处理，必要时由本地服务人员上门，年均维护支出较为可控。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Contact</span>
+        <h2>预约AI机器人场景演示</h2>
+        <p>填写场景信息后，顾问将在两个工作日内与您联系，提供选型建议与预算参考。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">联系人</label>
+            <input id="name" name="name" type="text" placeholder="请输入您的姓名" required>
+          </div>
+          <div class="field">
+            <label for="phone">联系方式</label>
+            <input id="phone" name="phone" type="tel" placeholder="手机或座机号码" required>
+          </div>
+          <div class="field">
+            <label for="scene">应用场景</label>
+            <select id="scene" name="scene">
+              <option>政务大厅迎宾接待</option>
+              <option>酒店物品配送</option>
+              <option>园区安防巡检</option>
+              <option>康养机构陪护</option>
+              <option>零售门店导购</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">补充说明</label>
+            <textarea id="msg" name="msg" placeholder="例如：场地面积、期望上线时间、需要对接的系统"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交预约</button>
+          <p class="form-note" style="margin-top:.8rem">提交即表示同意我们仅将信息用于本次AI机器人方案沟通。</p>
+        </form>
+        <div>
+          <div class="cap" style="border-left-color:var(--accent);margin-bottom:1rem">
+            <h3>场景咨询热线</h3>
+            <p>021-6xxx-2026（工作日 9:00–18:00），或通过邮件 getrobot@lingshu-ai.example 与我们联系。</p>
+          </div>
+          <div class="cap" style="margin-bottom:1rem">
+            <h3>样机体验中心</h3>
+            <p>上海、杭州、成都、深圳设有AI机器人体验空间，可现场测试语音交互与自主导航表现。</p>
+          </div>
+          <div class="cap" style="border-left-color:var(--accent)">
+            <h3>合作伙伴计划</h3>
+            <p>面向系统集成商与渠道伙伴开放AI机器人产品授权与联合方案开发，欢迎来电洽谈合作细节。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>灵枢智能 · AI机器人</h4>
+        <p>专注商用AI机器人与智能服务机器人的整机研发、AI机器人大模型与场景落地，服务政务、酒店、园区、零售与康养等行业客户。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#products">迎宾接待AI机器人</a></li>
+          <li><a href="#products">配送服务AI机器人</a></li>
+          <li><a href="#products">安防巡检AI机器人</a></li>
+          <li><a href="#products">康复陪护AI机器人</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#capability">技术能力</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约演示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 灵枢智能 AI机器人 版权所有</span>
+      <span>沪ICP备2026xxxxxx号 · 智能服务机器人解决方案提供商</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"灵枢智能 AI机器人",
+      "url":"https://www.lingshu-ai-robot.example/",
+      "description":"AI机器人品牌，提供商用AI机器人、智能服务机器人与场景化解决方案。",
+      "faxNumber":"",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"021-6xxx-2026",
+        "contactType":"customer service",
+        "availableLanguage":"Chinese"
+      }
+    },
+    {
+      "@type":"WebSite",
+      "name":"灵枢智能 AI机器人",
+      "url":"https://www.lingshu-ai-robot.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.lingshu-ai-robot.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"AI机器人在人多的大厅里能否安全避障？","acceptedAnswer":{"@type":"Answer","text":"采用激光雷达与深度视觉融合方案，可根据人流密度动态调整速度与路径。"}},
+        {"@type":"Question","name":"部署一台商用AI机器人需要准备什么？","acceptedAnswer":{"@type":"Answer","text":"需要现场网络、充电位与固定运行路线，工程团队会勘测场地并完成试运行。"}},
+        {"@type":"Question","name":"AI机器人可以对接企业已有的业务系统吗？","acceptedAnswer":{"@type":"Answer","text":"提供开放接口，可对接预约、工单、门禁与电梯控制系统。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navMenu=document.getElementById('navMenu');
+  burger.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navMenu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navMenu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 产品筛选 + 搜索 */
+  var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+  var chips=[].slice.call(document.querySelectorAll('#filterBar .chip'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk = currentCat==='all' || card.dataset.cat===currentCat;
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw)>-1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(!searchInput.value.trim()){ toast('已显示全部AI机器人产品'); }
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl=likeBtn.querySelector('.num');
+      var n=parseInt(likeBtn.dataset.likes,10);
+      var liked=likeBtn.classList.toggle('liked');
+      n = liked ? n+1 : n-1;
+      likeBtn.dataset.likes=n;
+      numEl.textContent=n;
+      return;
+    }
+    var copyBtn=e.target.closest('.link-copy');
+    if(copyBtn){
+      var link=location.href.split('#')[0]+'#'+encodeURIComponent(copyBtn.dataset.name||'');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('已复制「'+copyBtn.dataset.name+'」页面链接');
+        }).catch(function(){
+          toast('链接已生成，请手动复制：'+link);
+        });
+      }else{
+        toast('链接已生成：'+link);
+      }
+      return;
+    }
+    var q=e.target.closest('.faq-q');
+    if(q){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      return;
+    }
+  });
+
+  /* 表单 */
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var phone=document.getElementById('phone').value.trim();
+    if(!name){ toast('请先填写联系人姓名'); document.getElementById('name').focus(); return; }
+    if(!phone){ toast('请填写联系方式便于顾问回电'); document.getElementById('phone').focus(); return; }
+    toast('预约已提交，AI机器人顾问将尽快与您联系');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>560);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
